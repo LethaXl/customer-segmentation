@@ -1,6 +1,6 @@
 # Customer Segmentation
 
-[Read the research report (PDF)](customer-segmentation.pdf)
+[Read the research report (PDF)](https://aseef-portfolio.vercel.app/reports/customer-segmentation.pdf)
 
 This project groups 440 wholesale customers by annual spending across six product categories. Channel and Region provide context for interpreting the groups and are excluded from model fitting.
 
